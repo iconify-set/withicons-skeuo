@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsSkeuo: string
 {
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:a-arrow-down */
+    case AArrowDown = 'withicons-skeuo:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:a-arrow-up */
+    case AArrowUp = 'withicons-skeuo:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:a-large-small */
     case ALargeSmall = 'withicons-skeuo:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:abacus */
+    case Abacus = 'withicons-skeuo:abacus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:accessibility */
     case Accessibility = 'withicons-skeuo:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:alarm-clock-off */
     case AlarmClockOff = 'withicons-skeuo:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-skeuo:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:alert-circle */
     case AlertCircle = 'withicons-skeuo:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:angry */
     case Angry = 'withicons-skeuo:angry';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ant */
+    case Ant = 'withicons-skeuo:ant';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:aperture */
     case Aperture = 'withicons-skeuo:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:armchair */
     case Armchair = 'withicons-skeuo:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-big-down */
+    case ArrowBigDown = 'withicons-skeuo:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-big-left */
+    case ArrowBigLeft = 'withicons-skeuo:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-big-right */
+    case ArrowBigRight = 'withicons-skeuo:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-big-up */
     case ArrowBigUp = 'withicons-skeuo:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-skeuo:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-down-up */
+    case ArrowDownUp = 'withicons-skeuo:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-left */
     case ArrowLeft = 'withicons-skeuo:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-right */
     case ArrowRight = 'withicons-skeuo:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-right-left */
+    case ArrowRightLeft = 'withicons-skeuo:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-skeuo:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-skeuo:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:avocado */
+    case Avocado = 'withicons-skeuo:avocado';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:award */
     case Award = 'withicons-skeuo:award';
 
@@ -298,14 +331,26 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-skeuo:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:badge-help */
+    case BadgeHelp = 'withicons-skeuo:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:badge-info */
     case BadgeInfo = 'withicons-skeuo:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:badge-minus */
+    case BadgeMinus = 'withicons-skeuo:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:badge-percent */
     case BadgePercent = 'withicons-skeuo:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:badge-plus */
+    case BadgePlus = 'withicons-skeuo:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:badge-x */
     case BadgeX = 'withicons-skeuo:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:baggage-claim */
+    case BaggageClaim = 'withicons-skeuo:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:baguette */
     case Baguette = 'withicons-skeuo:baguette';
@@ -327,6 +372,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:banknote */
     case Banknote = 'withicons-skeuo:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-skeuo:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:barcode */
     case Barcode = 'withicons-skeuo:barcode';
@@ -363,6 +411,12 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bed */
     case Bed = 'withicons-skeuo:bed';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bed-double */
+    case BedDouble = 'withicons-skeuo:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bed-single */
+    case BedSingle = 'withicons-skeuo:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bee */
     case Bee = 'withicons-skeuo:bee';
@@ -412,11 +466,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:black-cat */
     case BlackCat = 'withicons-skeuo:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:blinds */
+    case Blinds = 'withicons-skeuo:blinds';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:blocks */
     case Blocks = 'withicons-skeuo:blocks';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bluetooth */
     case Bluetooth = 'withicons-skeuo:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bluetooth-connected */
+    case BluetoothConnected = 'withicons-skeuo:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bluetooth-off */
     case BluetoothOff = 'withicons-skeuo:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:book */
     case Book = 'withicons-skeuo:book';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:book-heart */
+    case BookHeart = 'withicons-skeuo:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:book-marked */
     case BookMarked = 'withicons-skeuo:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:boxes */
     case Boxes = 'withicons-skeuo:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:boxing-glove */
+    case BoxingGlove = 'withicons-skeuo:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:braces */
     case Braces = 'withicons-skeuo:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:briefcase-medical */
     case BriefcaseMedical = 'withicons-skeuo:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:bring-to-front */
+    case BringToFront = 'withicons-skeuo:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:broom */
     case Broom = 'withicons-skeuo:broom';
@@ -517,11 +586,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cable */
     case Cable = 'withicons-skeuo:cable';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cable-car */
+    case CableCar = 'withicons-skeuo:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cactus */
     case Cactus = 'withicons-skeuo:cactus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cake */
     case Cake = 'withicons-skeuo:cake';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cake-slice */
+    case CakeSlice = 'withicons-skeuo:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:calculator */
     case Calculator = 'withicons-skeuo:calculator';
@@ -535,8 +610,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:calendar-clock */
     case CalendarClock = 'withicons-skeuo:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:calendar-cog */
+    case CalendarCog = 'withicons-skeuo:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:calendar-dates */
+    case CalendarDates = 'withicons-skeuo:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:calendar-days */
     case CalendarDays = 'withicons-skeuo:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:calendar-fold */
+    case CalendarFold = 'withicons-skeuo:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:calendar-heart */
     case CalendarHeart = 'withicons-skeuo:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:camera-off */
     case CameraOff = 'withicons-skeuo:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:camera-plus */
+    case CameraPlus = 'withicons-skeuo:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:candy */
     case Candy = 'withicons-skeuo:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:car-front */
     case CarFront = 'withicons-skeuo:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:caravan */
+    case Caravan = 'withicons-skeuo:caravan';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:carrot */
     case Carrot = 'withicons-skeuo:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cash-register */
     case CashRegister = 'withicons-skeuo:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cassette-tape */
+    case CassetteTape = 'withicons-skeuo:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cast */
     case Cast = 'withicons-skeuo:cast';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:castle */
+    case Castle = 'withicons-skeuo:castle';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cat */
     case Cat = 'withicons-skeuo:cat';
@@ -634,6 +730,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-skeuo:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-bubble */
+    case ChartBubble = 'withicons-skeuo:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-candlestick */
     case ChartCandlestick = 'withicons-skeuo:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-gantt */
     case ChartGantt = 'withicons-skeuo:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-histogram */
+    case ChartHistogram = 'withicons-skeuo:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-line */
     case ChartLine = 'withicons-skeuo:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-pie */
     case ChartPie = 'withicons-skeuo:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-radar */
+    case ChartRadar = 'withicons-skeuo:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-scatter */
     case ChartScatter = 'withicons-skeuo:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-spline */
     case ChartSpline = 'withicons-skeuo:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-treemap */
+    case ChartTreemap = 'withicons-skeuo:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chart-waterfall */
+    case ChartWaterfall = 'withicons-skeuo:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:check */
     case Check = 'withicons-skeuo:check';
@@ -717,6 +828,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chevrons-up-down */
     case ChevronsUpDown = 'withicons-skeuo:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chili */
+    case Chili = 'withicons-skeuo:chili';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:chinese-knot */
     case ChineseKnot = 'withicons-skeuo:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:clock-check */
     case ClockCheck = 'withicons-skeuo:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:clock-plus */
+    case ClockPlus = 'withicons-skeuo:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:close */
     case Close = 'withicons-skeuo:close';
 
@@ -853,8 +970,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cloud-lightning */
     case CloudLightning = 'withicons-skeuo:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cloud-lock */
+    case CloudLock = 'withicons-skeuo:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cloud-moon */
     case CloudMoon = 'withicons-skeuo:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-skeuo:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cloud-off */
     case CloudOff = 'withicons-skeuo:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:contact */
     case Contact = 'withicons-skeuo:contact';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:contact-round */
+    case ContactRound = 'withicons-skeuo:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:contactless */
     case Contactless = 'withicons-skeuo:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:copy-check */
     case CopyCheck = 'withicons-skeuo:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:copy-plus */
+    case CopyPlus = 'withicons-skeuo:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:corner-down-left */
     case CornerDownLeft = 'withicons-skeuo:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:corner-up-right */
     case CornerUpRight = 'withicons-skeuo:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cow */
+    case Cow = 'withicons-skeuo:cow';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:cpu */
     case Cpu = 'withicons-skeuo:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:crown */
     case Crown = 'withicons-skeuo:crown';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:crutch */
+    case Crutch = 'withicons-skeuo:crutch';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:crystal-ball */
     case CrystalBall = 'withicons-skeuo:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:dollar-sign */
     case DollarSign = 'withicons-skeuo:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:dolphin */
+    case Dolphin = 'withicons-skeuo:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:donut */
     case Donut = 'withicons-skeuo:donut';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:door-closed */
     case DoorClosed = 'withicons-skeuo:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:door-lock */
+    case DoorLock = 'withicons-skeuo:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:door-open */
     case DoorOpen = 'withicons-skeuo:door-open';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:download */
     case Download = 'withicons-skeuo:download';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:drafting-compass */
+    case DraftingCompass = 'withicons-skeuo:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:drag-handle */
     case DragHandle = 'withicons-skeuo:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:droplet */
     case Droplet = 'withicons-skeuo:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:droplet-off */
+    case DropletOff = 'withicons-skeuo:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:droplets */
     case Droplets = 'withicons-skeuo:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:egg */
     case Egg = 'withicons-skeuo:egg';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:egg-fried */
+    case EggFried = 'withicons-skeuo:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:elephant */
+    case Elephant = 'withicons-skeuo:elephant';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:eraser */
     case Eraser = 'withicons-skeuo:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:fence */
     case Fence = 'withicons-skeuo:fence';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ferris-wheel */
+    case FerrisWheel = 'withicons-skeuo:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file */
     case File = 'withicons-skeuo:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-audio */
     case FileAudio = 'withicons-skeuo:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-badge */
+    case FileBadge = 'withicons-skeuo:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-box */
+    case FileBox = 'withicons-skeuo:file-box';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-chart */
     case FileChart = 'withicons-skeuo:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-down */
     case FileDown = 'withicons-skeuo:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-heart */
+    case FileHeart = 'withicons-skeuo:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-image */
     case FileImage = 'withicons-skeuo:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-json */
     case FileJson = 'withicons-skeuo:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-key */
+    case FileKey = 'withicons-skeuo:file-key';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-lock */
     case FileLock = 'withicons-skeuo:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-question */
     case FileQuestion = 'withicons-skeuo:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-scan */
+    case FileScan = 'withicons-skeuo:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-search */
     case FileSearch = 'withicons-skeuo:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-signature */
+    case FileSignature = 'withicons-skeuo:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-spreadsheet */
     case FileSpreadsheet = 'withicons-skeuo:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-symlink */
+    case FileSymlink = 'withicons-skeuo:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-terminal */
+    case FileTerminal = 'withicons-skeuo:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-text */
     case FileText = 'withicons-skeuo:file-text';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-up */
     case FileUp = 'withicons-skeuo:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-user */
+    case FileUser = 'withicons-skeuo:file-user';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:file-video */
     case FileVideo = 'withicons-skeuo:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:fingerprint */
     case Fingerprint = 'withicons-skeuo:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:fire-extinguisher */
+    case FireExtinguisher = 'withicons-skeuo:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:firecracker */
     case Firecracker = 'withicons-skeuo:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:fish */
     case Fish = 'withicons-skeuo:fish';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:fishing-rod */
+    case FishingRod = 'withicons-skeuo:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:flag */
     case Flag = 'withicons-skeuo:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:flask-conical */
     case FlaskConical = 'withicons-skeuo:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:flask-round */
+    case FlaskRound = 'withicons-skeuo:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:flip-horizontal */
     case FlipHorizontal = 'withicons-skeuo:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:flower */
     case Flower = 'withicons-skeuo:flower';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:flower-2 */
+    case Flower_2 = 'withicons-skeuo:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder */
     case Folder = 'withicons-skeuo:folder';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-archive */
+    case FolderArchive = 'withicons-skeuo:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-check */
     case FolderCheck = 'withicons-skeuo:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-closed */
+    case FolderClosed = 'withicons-skeuo:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-code */
+    case FolderCode = 'withicons-skeuo:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-cog */
+    case FolderCog = 'withicons-skeuo:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-down */
     case FolderDown = 'withicons-skeuo:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-git */
+    case FolderGit = 'withicons-skeuo:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-heart */
+    case FolderHeart = 'withicons-skeuo:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-input */
+    case FolderInput = 'withicons-skeuo:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-kanban */
+    case FolderKanban = 'withicons-skeuo:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-key */
+    case FolderKey = 'withicons-skeuo:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-lock */
     case FolderLock = 'withicons-skeuo:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-open */
     case FolderOpen = 'withicons-skeuo:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-output */
+    case FolderOutput = 'withicons-skeuo:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-pen */
+    case FolderPen = 'withicons-skeuo:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-plus */
     case FolderPlus = 'withicons-skeuo:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-search */
     case FolderSearch = 'withicons-skeuo:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-sync */
+    case FolderSync = 'withicons-skeuo:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:folder-tree */
     case FolderTree = 'withicons-skeuo:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:footprints */
     case Footprints = 'withicons-skeuo:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:forklift */
+    case Forklift = 'withicons-skeuo:forklift';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:forward */
     case Forward = 'withicons-skeuo:forward';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:french-fries */
+    case FrenchFries = 'withicons-skeuo:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:frown */
     case Frown = 'withicons-skeuo:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:git-branch-plus */
     case GitBranchPlus = 'withicons-skeuo:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:git-cherry-pick */
+    case GitCherryPick = 'withicons-skeuo:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:git-commit */
     case GitCommit = 'withicons-skeuo:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:grid-2x2 */
     case Grid_2x2 = 'withicons-skeuo:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:grid-3x3 */
+    case Grid_3x3 = 'withicons-skeuo:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:grip-horizontal */
     case GripHorizontal = 'withicons-skeuo:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:gulal */
     case Gulal = 'withicons-skeuo:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ham */
+    case Ham = 'withicons-skeuo:ham';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hammer */
     case Hammer = 'withicons-skeuo:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hand-coins */
     case HandCoins = 'withicons-skeuo:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hand-grab */
+    case HandGrab = 'withicons-skeuo:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hand-heart */
     case HandHeart = 'withicons-skeuo:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hand-helping */
+    case HandHelping = 'withicons-skeuo:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hand-metal */
+    case HandMetal = 'withicons-skeuo:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hand-sanitizer */
+    case HandSanitizer = 'withicons-skeuo:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:handshake */
     case Handshake = 'withicons-skeuo:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:heading-3 */
     case Heading_3 = 'withicons-skeuo:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:heading-4 */
+    case Heading_4 = 'withicons-skeuo:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:headphones */
     case Headphones = 'withicons-skeuo:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:history */
     case History = 'withicons-skeuo:history';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hockey */
+    case Hockey = 'withicons-skeuo:hockey';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:holi-splash */
     case HoliSplash = 'withicons-skeuo:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hospital */
     case Hospital = 'withicons-skeuo:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hospital-bed */
+    case HospitalBed = 'withicons-skeuo:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hot-cocoa */
     case HotCocoa = 'withicons-skeuo:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hot-dog */
+    case HotDog = 'withicons-skeuo:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:hotel */
     case Hotel = 'withicons-skeuo:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ice-cream */
     case IceCream = 'withicons-skeuo:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-skeuo:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:id-card */
     case IdCard = 'withicons-skeuo:id-card';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image */
     case Image = 'withicons-skeuo:image';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image-down */
+    case ImageDown = 'withicons-skeuo:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image-minus */
+    case ImageMinus = 'withicons-skeuo:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image-off */
     case ImageOff = 'withicons-skeuo:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image-play */
+    case ImagePlay = 'withicons-skeuo:image-play';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image-plus */
     case ImagePlus = 'withicons-skeuo:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image-sparkles */
     case ImageSparkles = 'withicons-skeuo:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:image-up */
+    case ImageUp = 'withicons-skeuo:image-up';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:images */
     case Images = 'withicons-skeuo:images';
@@ -1537,6 +1822,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:info-circle */
     case InfoCircle = 'withicons-skeuo:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:iron */
+    case Iron = 'withicons-skeuo:iron';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:italic */
     case Italic = 'withicons-skeuo:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:kanban */
     case Kanban = 'withicons-skeuo:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:kayak */
+    case Kayak = 'withicons-skeuo:kayak';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:key */
     case Key = 'withicons-skeuo:key';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:key-round */
     case KeyRound = 'withicons-skeuo:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:key-square */
+    case KeySquare = 'withicons-skeuo:key-square';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:keyboard */
     case Keyboard = 'withicons-skeuo:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:keyboard-off */
+    case KeyboardOff = 'withicons-skeuo:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:kite */
     case Kite = 'withicons-skeuo:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:laddoo */
     case Laddoo = 'withicons-skeuo:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ladybug */
+    case Ladybug = 'withicons-skeuo:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lamp */
     case Lamp = 'withicons-skeuo:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lamp-ceiling */
+    case LampCeiling = 'withicons-skeuo:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lamp-desk */
     case LampDesk = 'withicons-skeuo:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lamp-floor */
+    case LampFloor = 'withicons-skeuo:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:landmark */
     case Landmark = 'withicons-skeuo:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:layout-list */
     case LayoutList = 'withicons-skeuo:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-skeuo:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:layout-template */
     case LayoutTemplate = 'withicons-skeuo:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:leaf */
     case Leaf = 'withicons-skeuo:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:leafy-green */
+    case LeafyGreen = 'withicons-skeuo:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:library */
     case Library = 'withicons-skeuo:library';
@@ -1623,6 +1935,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lightbulb-off */
     case LightbulbOff = 'withicons-skeuo:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lighthouse */
+    case Lighthouse = 'withicons-skeuo:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:link */
     case Link = 'withicons-skeuo:link';
@@ -1639,6 +1954,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-checks */
     case ListChecks = 'withicons-skeuo:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-collapse */
+    case ListCollapse = 'withicons-skeuo:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-filter */
     case ListFilter = 'withicons-skeuo:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-plus */
     case ListPlus = 'withicons-skeuo:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-start */
+    case ListStart = 'withicons-skeuo:list-start';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-todo */
     case ListTodo = 'withicons-skeuo:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-tree */
     case ListTree = 'withicons-skeuo:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-video */
+    case ListVideo = 'withicons-skeuo:list-video';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:list-x */
     case ListX = 'withicons-skeuo:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:loader-circle */
     case LoaderCircle = 'withicons-skeuo:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-skeuo:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:locate-fixed */
     case LocateFixed = 'withicons-skeuo:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lunar-drum */
     case LunarDrum = 'withicons-skeuo:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:lungs */
+    case Lungs = 'withicons-skeuo:lungs';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:magnet */
     case Magnet = 'withicons-skeuo:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:map-pin-check */
     case MapPinCheck = 'withicons-skeuo:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:map-pin-house */
+    case MapPinHouse = 'withicons-skeuo:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:map-pin-off */
     case MapPinOff = 'withicons-skeuo:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:map-pin-plus */
     case MapPinPlus = 'withicons-skeuo:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:map-pinned */
+    case MapPinned = 'withicons-skeuo:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:marigold */
     case Marigold = 'withicons-skeuo:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:megaphone */
     case Megaphone = 'withicons-skeuo:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:megaphone-off */
+    case MegaphoneOff = 'withicons-skeuo:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:meh */
     case Meh = 'withicons-skeuo:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-circle-more */
     case MessageCircleMore = 'withicons-skeuo:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-circle-off */
+    case MessageCircleOff = 'withicons-skeuo:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-circle-plus */
     case MessageCirclePlus = 'withicons-skeuo:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-circle-question */
     case MessageCircleQuestion = 'withicons-skeuo:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-circle-reply */
+    case MessageCircleReply = 'withicons-skeuo:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-circle-warning */
+    case MessageCircleWarning = 'withicons-skeuo:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-circle-x */
+    case MessageCircleX = 'withicons-skeuo:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-square */
     case MessageSquare = 'withicons-skeuo:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-square-dot */
     case MessageSquareDot = 'withicons-skeuo:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-square-heart */
+    case MessageSquareHeart = 'withicons-skeuo:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-square-more */
+    case MessageSquareMore = 'withicons-skeuo:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-square-plus */
     case MessageSquarePlus = 'withicons-skeuo:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-square-quote */
+    case MessageSquareQuote = 'withicons-skeuo:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:message-square-text */
     case MessageSquareText = 'withicons-skeuo:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:messages */
     case Messages = 'withicons-skeuo:messages';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:messages-square */
+    case MessagesSquare = 'withicons-skeuo:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:mic-2 */
+    case Mic_2 = 'withicons-skeuo:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:mic-vocal */
     case MicVocal = 'withicons-skeuo:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:monitor */
     case Monitor = 'withicons-skeuo:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:monitor-check */
+    case MonitorCheck = 'withicons-skeuo:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:monitor-off */
     case MonitorOff = 'withicons-skeuo:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:monitor-play */
+    case MonitorPlay = 'withicons-skeuo:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:monitor-smartphone */
     case MonitorSmartphone = 'withicons-skeuo:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:monitor-speaker */
+    case MonitorSpeaker = 'withicons-skeuo:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:moon */
     case Moon = 'withicons-skeuo:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:move */
     case Move = 'withicons-skeuo:move';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:move-diagonal */
+    case MoveDiagonal = 'withicons-skeuo:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:mushroom */
     case Mushroom = 'withicons-skeuo:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:music-note */
     case MusicNote = 'withicons-skeuo:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:music-off */
+    case MusicOff = 'withicons-skeuo:music-off';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:navigation */
     case Navigation = 'withicons-skeuo:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:octagon-x */
     case OctagonX = 'withicons-skeuo:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:octopus */
+    case Octopus = 'withicons-skeuo:octopus';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:oven */
     case Oven = 'withicons-skeuo:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:package-plus */
     case PackagePlus = 'withicons-skeuo:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:package-search */
+    case PackageSearch = 'withicons-skeuo:package-search';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:package-x */
     case PackageX = 'withicons-skeuo:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:panel-bottom */
     case PanelBottom = 'withicons-skeuo:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:panel-left */
+    case PanelLeft = 'withicons-skeuo:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:panel-left-close */
     case PanelLeftClose = 'withicons-skeuo:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:paw-print */
     case PawPrint = 'withicons-skeuo:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:peach */
+    case Peach = 'withicons-skeuo:peach';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:peacock-feather */
     case PeacockFeather = 'withicons-skeuo:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pear */
+    case Pear = 'withicons-skeuo:pear';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pen-line */
     case PenLine = 'withicons-skeuo:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pencil */
     case Pencil = 'withicons-skeuo:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pencil-off */
+    case PencilOff = 'withicons-skeuo:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pencil-ruler */
     case PencilRuler = 'withicons-skeuo:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:percent */
     case Percent = 'withicons-skeuo:percent';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:person-cycling */
+    case PersonCycling = 'withicons-skeuo:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:person-dancing */
+    case PersonDancing = 'withicons-skeuo:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:person-running */
     case PersonRunning = 'withicons-skeuo:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:person-swimming */
     case PersonSwimming = 'withicons-skeuo:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:person-walking */
+    case PersonWalking = 'withicons-skeuo:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:phone */
     case Phone = 'withicons-skeuo:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:phone-outgoing */
     case PhoneOutgoing = 'withicons-skeuo:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:phone-plus */
+    case PhonePlus = 'withicons-skeuo:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:piano */
     case Piano = 'withicons-skeuo:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pin-off */
     case PinOff = 'withicons-skeuo:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pinata */
+    case Pinata = 'withicons-skeuo:pinata';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pipette */
     case Pipette = 'withicons-skeuo:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:plum-blossom */
     case PlumBlossom = 'withicons-skeuo:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:plumbob */
+    case Plumbob = 'withicons-skeuo:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:plus */
     case Plus = 'withicons-skeuo:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:popcorn */
     case Popcorn = 'withicons-skeuo:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:postcard */
+    case Postcard = 'withicons-skeuo:postcard';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:potted-plant */
     case PottedPlant = 'withicons-skeuo:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:presentation */
     case Presentation = 'withicons-skeuo:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:pretzel */
+    case Pretzel = 'withicons-skeuo:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:printer */
     case Printer = 'withicons-skeuo:printer';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:printer-check */
+    case PrinterCheck = 'withicons-skeuo:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:projector */
     case Projector = 'withicons-skeuo:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rangoli-pattern */
     case RangoliPattern = 'withicons-skeuo:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rat */
+    case Rat = 'withicons-skeuo:rat';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:receipt */
     case Receipt = 'withicons-skeuo:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:redo */
     case Redo = 'withicons-skeuo:redo';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:redo-2 */
+    case Redo_2 = 'withicons-skeuo:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:refresh */
     case Refresh = 'withicons-skeuo:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rocket */
     case Rocket = 'withicons-skeuo:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:roller-coaster */
+    case RollerCoaster = 'withicons-skeuo:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rolling-pin */
     case RollingPin = 'withicons-skeuo:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rose-bouquet */
     case RoseBouquet = 'withicons-skeuo:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rotate-3d */
+    case Rotate_3d = 'withicons-skeuo:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rotate-ccw */
     case RotateCcw = 'withicons-skeuo:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rss */
     case Rss = 'withicons-skeuo:rss';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:rugby */
+    case Rugby = 'withicons-skeuo:rugby';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ruler */
     case Ruler = 'withicons-skeuo:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:scan-face */
     case ScanFace = 'withicons-skeuo:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:scan-line */
+    case ScanLine = 'withicons-skeuo:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:scan-qr-code */
+    case ScanQrCode = 'withicons-skeuo:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:scan-search */
     case ScanSearch = 'withicons-skeuo:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:screen-share */
     case ScreenShare = 'withicons-skeuo:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:screen-share-off */
+    case ScreenShareOff = 'withicons-skeuo:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:screwdriver */
     case Screwdriver = 'withicons-skeuo:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:send-horizontal */
     case SendHorizontal = 'withicons-skeuo:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:send-to-back */
+    case SendToBack = 'withicons-skeuo:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:server */
     case Server = 'withicons-skeuo:server';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:server-cog */
     case ServerCog = 'withicons-skeuo:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:server-crash */
+    case ServerCrash = 'withicons-skeuo:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:server-off */
     case ServerOff = 'withicons-skeuo:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shield-alert */
     case ShieldAlert = 'withicons-skeuo:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shield-ban */
+    case ShieldBan = 'withicons-skeuo:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shield-check */
     case ShieldCheck = 'withicons-skeuo:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-skeuo:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shield-half */
     case ShieldHalf = 'withicons-skeuo:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shirt */
     case Shirt = 'withicons-skeuo:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shoe */
+    case Shoe = 'withicons-skeuo:shoe';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shopping-bag */
     case ShoppingBag = 'withicons-skeuo:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-skeuo:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shopping-cart-x */
+    case ShoppingCartX = 'withicons-skeuo:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shovel */
     case Shovel = 'withicons-skeuo:shovel';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shower-head */
     case ShowerHead = 'withicons-skeuo:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shrimp */
+    case Shrimp = 'withicons-skeuo:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:shuffle */
     case Shuffle = 'withicons-skeuo:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:signal */
     case Signal = 'withicons-skeuo:signal';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:signal-high */
+    case SignalHigh = 'withicons-skeuo:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:signal-zero */
+    case SignalZero = 'withicons-skeuo:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:signature */
     case Signature = 'withicons-skeuo:signature';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:signpost */
     case Signpost = 'withicons-skeuo:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:sim-card */
+    case SimCard = 'withicons-skeuo:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:siren */
     case Siren = 'withicons-skeuo:siren';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:skateboard */
+    case Skateboard = 'withicons-skeuo:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:skip-back */
     case SkipBack = 'withicons-skeuo:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:sliders */
     case Sliders = 'withicons-skeuo:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-skeuo:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:smartphone */
     case Smartphone = 'withicons-skeuo:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:smartphone-charging */
     case SmartphoneCharging = 'withicons-skeuo:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:smartphone-lock */
+    case SmartphoneLock = 'withicons-skeuo:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:smartphone-message */
     case SmartphoneMessage = 'withicons-skeuo:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:smile-plus */
     case SmilePlus = 'withicons-skeuo:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:snail */
+    case Snail = 'withicons-skeuo:snail';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:snake */
+    case Snake = 'withicons-skeuo:snake';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:snow-globe */
     case SnowGlobe = 'withicons-skeuo:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:snowboard */
+    case Snowboard = 'withicons-skeuo:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:snowflake */
     case Snowflake = 'withicons-skeuo:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:split */
     case Split = 'withicons-skeuo:split';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:spray-can */
+    case SprayCan = 'withicons-skeuo:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:sprout */
     case Sprout = 'withicons-skeuo:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:square-minus */
     case SquareMinus = 'withicons-skeuo:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:square-play */
+    case SquarePlay = 'withicons-skeuo:square-play';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:square-plus */
     case SquarePlus = 'withicons-skeuo:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-skeuo:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:square-terminal */
     case SquareTerminal = 'withicons-skeuo:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:square-x */
     case SquareX = 'withicons-skeuo:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:squirrel */
+    case Squirrel = 'withicons-skeuo:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:stamp */
     case Stamp = 'withicons-skeuo:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:sun-moon */
     case SunMoon = 'withicons-skeuo:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:sun-snow */
+    case SunSnow = 'withicons-skeuo:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:sunrise */
     case Sunrise = 'withicons-skeuo:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:superscript */
     case Superscript = 'withicons-skeuo:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:surfboard */
+    case Surfboard = 'withicons-skeuo:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:surprised */
     case Surprised = 'withicons-skeuo:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tablet */
     case Tablet = 'withicons-skeuo:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tablet-smartphone */
+    case TabletSmartphone = 'withicons-skeuo:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:taco */
+    case Taco = 'withicons-skeuo:taco';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tag */
     case Tag = 'withicons-skeuo:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:text-cursor-input */
     case TextCursorInput = 'withicons-skeuo:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:text-quote */
+    case TextQuote = 'withicons-skeuo:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:text-search */
     case TextSearch = 'withicons-skeuo:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ticket */
     case Ticket = 'withicons-skeuo:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ticket-check */
+    case TicketCheck = 'withicons-skeuo:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ticket-percent */
     case TicketPercent = 'withicons-skeuo:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tickets-plane */
+    case TicketsPlane = 'withicons-skeuo:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:timer */
     case Timer = 'withicons-skeuo:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:timer-reset */
     case TimerReset = 'withicons-skeuo:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:toaster */
+    case Toaster = 'withicons-skeuo:toaster';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:toggle */
     case Toggle = 'withicons-skeuo:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:toggle-right */
+    case ToggleRight = 'withicons-skeuo:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:toilet */
     case Toilet = 'withicons-skeuo:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tornado */
     case Tornado = 'withicons-skeuo:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tractor */
+    case Tractor = 'withicons-skeuo:tractor';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:traffic-cone */
     case TrafficCone = 'withicons-skeuo:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:train */
     case Train = 'withicons-skeuo:train';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tram-front */
+    case TramFront = 'withicons-skeuo:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:trash */
     case Trash = 'withicons-skeuo:trash';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:trash-2 */
     case Trash_2 = 'withicons-skeuo:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:trash-x */
+    case TrashX = 'withicons-skeuo:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tree-deciduous */
     case TreeDeciduous = 'withicons-skeuo:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:trending-up */
     case TrendingUp = 'withicons-skeuo:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:trending-up-down */
+    case TrendingUpDown = 'withicons-skeuo:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:triangle */
     case Triangle = 'withicons-skeuo:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:truck */
     case Truck = 'withicons-skeuo:truck';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:trumpet */
+    case Trumpet = 'withicons-skeuo:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:turtle */
     case Turtle = 'withicons-skeuo:turtle';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tv */
     case Tv = 'withicons-skeuo:tv';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:tv-minimal */
+    case TvMinimal = 'withicons-skeuo:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:type */
     case Type = 'withicons-skeuo:type';
@@ -2800,11 +3355,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:umbrella */
     case Umbrella = 'withicons-skeuo:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:umbrella-off */
+    case UmbrellaOff = 'withicons-skeuo:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:underline */
     case Underline = 'withicons-skeuo:underline';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:undo */
     case Undo = 'withicons-skeuo:undo';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:undo-2 */
+    case Undo_2 = 'withicons-skeuo:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:ungroup */
     case Ungroup = 'withicons-skeuo:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:user-heart */
     case UserHeart = 'withicons-skeuo:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:user-key */
+    case UserKey = 'withicons-skeuo:user-key';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:user-lock */
     case UserLock = 'withicons-skeuo:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:user-round */
     case UserRound = 'withicons-skeuo:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:user-round-check */
+    case UserRoundCheck = 'withicons-skeuo:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:user-round-plus */
+    case UserRoundPlus = 'withicons-skeuo:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:user-search */
     case UserSearch = 'withicons-skeuo:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:users-round */
     case UsersRound = 'withicons-skeuo:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:users-x */
+    case UsersX = 'withicons-skeuo:users-x';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:utensils */
     case Utensils = 'withicons-skeuo:utensils';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:utensils-crossed */
     case UtensilsCrossed = 'withicons-skeuo:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:vacuum */
+    case Vacuum = 'withicons-skeuo:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:variable */
     case Variable = 'withicons-skeuo:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:video-plus */
     case VideoPlus = 'withicons-skeuo:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:violin */
+    case Violin = 'withicons-skeuo:violin';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:virus */
     case Virus = 'withicons-skeuo:virus';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:voicemail */
     case Voicemail = 'withicons-skeuo:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:volcano */
+    case Volcano = 'withicons-skeuo:volcano';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:volleyball */
     case Volleyball = 'withicons-skeuo:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:vr-headset */
     case VrHeadset = 'withicons-skeuo:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:walkie-talkie */
+    case WalkieTalkie = 'withicons-skeuo:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:wallet */
     case Wallet = 'withicons-skeuo:wallet';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:wallet-cards */
     case WalletCards = 'withicons-skeuo:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:wallet-minimal */
+    case WalletMinimal = 'withicons-skeuo:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:wand */
     case Wand = 'withicons-skeuo:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:water-balloon */
     case WaterBalloon = 'withicons-skeuo:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:watermelon */
+    case Watermelon = 'withicons-skeuo:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:waves */
     case Waves = 'withicons-skeuo:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsSkeuo: string
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:weight */
     case Weight = 'withicons-skeuo:weight';
 
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:whale */
+    case Whale = 'withicons-skeuo:whale';
+
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:wheat */
     case Wheat = 'withicons-skeuo:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:whistle */
+    case Whistle = 'withicons-skeuo:whistle';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:wifi */
     case Wifi = 'withicons-skeuo:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsSkeuo: string
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:workflow */
     case Workflow = 'withicons-skeuo:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:worm */
+    case Worm = 'withicons-skeuo:worm';
 
     /** @see https://icones.js.org/collection/withicons-skeuo?icon=withicons-skeuo:worried */
     case Worried = 'withicons-skeuo:worried';
